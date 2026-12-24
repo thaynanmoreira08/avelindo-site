@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Avelindo é uma ferramenta interna de gestão de marketplaces, em desenvolvimento, com inteligência artificial para apoiar a operação.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Avelindo | Gestão interna de marketplaces</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Avelindo, início"><span class="brand-mark" aria-hidden="true"></span>Avelindo</a>
+      <nav aria-label="Navegação principal">
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="stage"><span aria-hidden="true"></span> Em desenvolvimento</p>
+          <h1>Gestão de marketplaces em um só lugar.</h1>
+          <p>O Avelindo é uma ferramenta de gestão interna que usa inteligência artificial para apoiar a análise e a rotina de vendedores em marketplaces.</p>
+          <a class="primary-link" href="#funcionalidades">Ver funcionalidades previstas <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <figure class="preview">
+          <figcaption><span class="preview-mark" aria-hidden="true"></span> Visão da operação <span class="preview-label">Demonstração ilustrativa</span></figcaption>
+          <div class="preview-body">
+            <div class="preview-controls" aria-label="Escolha uma área da demonstração" hidden>
+              <button type="button" aria-pressed="true" data-view="vendas">Vendas</button>
+              <button type="button" aria-pressed="false" data-view="estoque">Estoque</button>
+              <button type="button" aria-pressed="false" data-view="analises">Análises</button>
+            </div>
+            <div class="preview-content" aria-live="polite" aria-atomic="true">
+              <h2 id="preview-title">Acompanhe seus pedidos</h2>
+              <p id="preview-description">Consulte o andamento das vendas por canal e identifique pedidos que precisam de atenção.</p>
+              <ul class="preview-list">
+                <li><span class="preview-icon" aria-hidden="true">↗</span><span id="preview-item-1">Pedidos por marketplace</span></li>
+                <li><span class="preview-icon" aria-hidden="true">≡</span><span id="preview-item-2">Situação dos pedidos</span></li>
+                <li><span class="preview-icon" aria-hidden="true">◷</span><span id="preview-item-3">Histórico de vendas</span></li>
+              </ul>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section" id="funcionalidades" aria-labelledby="funcionalidades-titulo">
+      <h2 id="funcionalidades-titulo">Funcionalidades previstas</h2>
+      <p class="section-intro">A primeira integração é com o Mercado Livre Brasil, com foco em consultar a conta autorizada, os anúncios, o estoque e os pedidos. Shopee, SHEIN, Temu e TikTok Shop estão no planejamento.</p>
+      <div class="features">
+        <article><span class="feature-icon" aria-hidden="true">↗</span><h3>Vendas e pedidos</h3><p>Acompanhar os pedidos e a situação das vendas por marketplace.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▦</span><h3>Produtos e estoque</h3><p>Consultar anúncios e disponibilidade para apoiar a gestão do catálogo.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">≈</span><h3>Preços e concorrência</h3><p>Comparar indicadores e usar IA para apoiar decisões de precificação.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◇</span><h3>Anúncios</h3><p>Reunir informações de anúncios e identificar oportunidades de revisão.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">☷</span><h3>Atendimento</h3><p>Organizar solicitações e preparar sugestões de resposta para revisão humana.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">≡</span><h3>Relatórios financeiros</h3><p>Consolidar indicadores operacionais e financeiros em relatórios internos.</p></article>
+      </div>
+    </section>
+
+    <section class="privacy-section" id="privacidade" aria-labelledby="privacidade-titulo">
+      <div class="container section privacy-layout">
+        <div>
+          <h2 id="privacidade-titulo">Política de privacidade</h2>
+          <p class="section-intro">Esta política descreve o funcionamento da página pública e o tratamento previsto para a ferramenta em desenvolvimento.</p>
+        </div>
+        <div class="privacy-details">
+          <details open>
+            <summary>Visitas à página pública</summary>
+            <p>A página é informativa e não contém formulários, cookies próprios ou ferramentas de rastreamento. A hospedagem no GitHub Pages pode registrar informações técnicas, como o endereço IP, conforme a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">política de privacidade do GitHub</a>.</p>
+          </details>
+          <details>
+            <summary>Dados acessados na ferramenta interna</summary>
+            <p>Ao autorizar uma integração, o vendedor concede acesso aos dados previstos nas permissões da plataforma. A etapa inicial prevê consultar o perfil autorizado, os identificadores e dados de anúncios, a disponibilidade de estoque e informações operacionais de pedidos. O uso previsto é a gestão interna da operação do vendedor.</p>
+          </details>
+          <details>
+            <summary>Segurança, acesso e uso de inteligência artificial</summary>
+            <p>O projeto prevê restringir o acesso a pessoas autorizadas e proteger as credenciais mantidas no ambiente interno. As funções de IA previstas apoiam análises e sugestões sujeitas à revisão humana. O compartilhamento de dados com serviços de IA, se adotado, deverá ser descrito nesta política antes de seu uso.</p>
+          </details>
+          <details>
+            <summary>Retenção, revogação e solicitações</summary>
+            <p>Os prazos de retenção serão definidos antes da operação regular. O vendedor pode gerenciar a autorização no marketplace. Solicitações sobre acesso, correção ou exclusão de dados podem ser enviadas pelo contato indicado abaixo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section contact" id="contato" aria-labelledby="contato-titulo">
+      <div>
+        <h2 id="contato-titulo">Contato do responsável</h2>
+        <p>Canal para dúvidas sobre o Avelindo, a integração e o tratamento de dados.</p>
+      </div>
+      <dl>
+        <div><dt>Responsável</dt><dd>Flush Educação</dd></div>
+        <div><dt>E-mail de contato</dt><dd><a href="mailto:flusheducacao@gmail.com">flusheducacao@gmail.com</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"></span>Avelindo</a>
+      <p>Projeto independente em desenvolvimento.</p>
+    </div>
+  </footer>
+</body>
+</html>
